@@ -1,0 +1,7 @@
+[{
+    "userId":1,
+    "userName":"Neha",
+    "userEmail":"neha@gmail.com",
+    "userPwd":"neha123",
+     "isActive": true
+}]
